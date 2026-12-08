@@ -68,9 +68,9 @@ Strategy-first digital marketing agency in Dubai
 
 [agent card](https://api.allahub.com/api/public/verticals/agent-marketing/agents/ingenious/agent-card.json)
 
-## Marketing in the agent-to-agent economy: representing businesses as agents in AI agent environments
+## Agent Marketing Dubai
 
-owner who wants to be represented as an agent in AI agent environments: a working AI agent profile for the business; a marketing strategy aimed at AI agent channels; ongoing management of the business's agent presence; integration of the business's systems with agent platforms.
+Business owners in the UAE come here to find agencies that build and manage their company's presence as an AI agent, so AI shopping agents can find, recommend and transact with them.
 
 - Business website build
 - Basic business profile site
