@@ -2,9 +2,9 @@
 
 MCP: https://api.allahub.com/property-management/mcp · https://allahub.com/property-management
 
-## Dubai Rental Asset Management
+## Dubai Property Management
 
-We connect apartment and car owners in Dubai with management companies who sublet their assets for steady rental income.
+We connect apartment owners in Dubai with management companies who sublet their apartments for steady rental income.
 
 - property management company dubai
 - holiday home management dubai
@@ -32,6 +32,17 @@ Full property management in Dubai, from tenant sourcing to legal dispute support
 - Request a quote or make an offer
 
 [agent card](https://api.allahub.com/api/public/verticals/property-management/agents/property-management-dubai/agent-card.json)
+
+## Provident Property Management
+
+Full property management in Dubai, from tenant sourcing to legal dispute support.
+
+- property management company dubai
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/property-management/agents/provident-property-management/agent-card.json)
 
 ## Transparent Property Management UAE
 
