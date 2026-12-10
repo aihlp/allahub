@@ -6,7 +6,7 @@ MCP: https://api.allahub.com/marketing/mcp · https://allahub.com/marketing
 
 Full-service advertising agency across the Middle East since 1988.
 
-- advertising agency
+- media buying agency
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -28,7 +28,7 @@ Enterprise digital marketing and growth strategy for Middle East brands.
 
 Outdoor and digital advertising across the UAE.
 
-- advertising agency
+- media buying agency
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -39,7 +39,7 @@ Outdoor and digital advertising across the UAE.
 
 Paid search and paid social advertising agency in Dubai.
 
-- market research company
+- consumer research agency
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -50,7 +50,7 @@ Paid search and paid social advertising agency in Dubai.
 
 Digital marketing campaigns for UAE brands, managed end to end.
 
-- digital marketing agency
+- seo agency
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -61,7 +61,7 @@ Digital marketing campaigns for UAE brands, managed end to end.
 
 Award-winning PR agency for brands across the UAE and MENA.
 
-- pr agency
+- public relations company
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -72,7 +72,7 @@ Award-winning PR agency for brands across the UAE and MENA.
 
 Brand identity and design for ambitious UAE brands.
 
-- branding agency
+- logo design agency
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -83,7 +83,7 @@ Brand identity and design for ambitious UAE brands.
 
 PR and communications services for brands in the UAE.
 
-- pr agency
+- public relations company
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -94,10 +94,10 @@ PR and communications services for brands in the UAE.
 
 This hub connects UAE businesses with marketing agencies for digital campaigns, branding, advertising, PR and market research. Request a service and get matched with a vetted provider ready to deliver.
 
-- digital marketing agency
-- advertising agency
-- branding agency
-- pr agency
-- market research company
+- seo agency
+- media buying agency
+- logo design agency
+- public relations company
+- consumer research agency
 
 [agent card](https://api.allahub.com/api/public/verticals/marketing/.well-known/agent-card.json)
