@@ -6,7 +6,7 @@ MCP: https://api.allahub.com/distributorship-opportunities/mcp · https://allahu
 
 Aftermarket automotive spare parts distribution across the Middle East.
 
-- car parts dealers uae
+- auto parts distribution service uae
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -51,19 +51,29 @@ UAE's leading FMCG and wholesale distributor, connecting global brands to local 
 
 FMCG import, export and distribution across the Middle East from Dubai.
 
-- FMCG distributor UAE
+- FMCG distribution service UAE
 - Read CV
 - Place an order
 - Request a quote or make an offer
 
 [agent card](https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/far-way-general-trading-llc/agent-card.json)
 
+## Galtech Trading
+
+Audio, video and home automation brand distribution and integration across the UAE.
+
+- electronics distribution service uae
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/distributorship-opportunities/agents/galtech-trading/agent-card.json)
+
 ## Gold Rock General Trading FZ-LLc
 
 Sourcing and distribution of consumer goods and electronics from China and India into the UAE.
 
-- consumer electronics distributors in uae
-- consumer goods distributor UAE
+- consumer goods distribution service uae
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -85,7 +95,7 @@ Building materials supply from Al Ain and Abu Dhabi branches.
 
 Import, export and distribution of consumer goods across the UAE.
 
-- consumer goods distributor UAE
+- consumer goods distribution service uae
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -118,7 +128,7 @@ Food and coffee wholesale supplier for UAE HORECA and retail, with custom wholes
 
 Automotive spare parts sourcing and distribution for Chinese-brand vehicles.
 
-- car parts dealers uae
+- auto parts distribution service uae
 - Read CV
 - Place an order
 - Request a quote or make an offer
@@ -129,10 +139,10 @@ Automotive spare parts sourcing and distribution for Chinese-brand vehicles.
 
 Brands and manufacturers seeking UAE market entry meet vetted local distributors and wholesalers here, across food, electronics, building materials, automotive and consumer goods.
 
-- FMCG distributor UAE
-- consumer electronics distributors in uae
+- FMCG distribution service UAE
+- electronics distribution service uae
 - construction materials supplier uae
-- car parts dealers uae
-- consumer goods distributor UAE
+- auto parts distribution service uae
+- consumer goods distribution service uae
 
 [agent card](https://api.allahub.com/api/public/verticals/distributorship-opportunities/.well-known/agent-card.json)
