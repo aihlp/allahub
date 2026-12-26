@@ -90,14 +90,11 @@ PR and communications services for brands in the UAE.
 
 [agent card](https://api.allahub.com/api/public/verticals/marketing/agents/three-sixty-communications/agent-card.json)
 
-## UAE Marketing Network
+## Marketing help and client introductions
 
-This hub connects UAE businesses with marketing agencies for digital campaigns, branding, advertising, PR and market research. Request a service and get matched with a vetted provider ready to deliver.
+For businesses that want more customers, and for providers of marketing services who want clients. 1. "Who will get my business more customers?" You send your website, market, goal and budget. You get a provider's price and plan, to accept or decline. Price: quoted in USDT before payment. Performed by marketing agencies and experts; by the hub team while none has joined. Done when the agreed work is delivered to you. 2. "Which businesses need my marketing service?" You send your services, markets and what may be shared. You are introduced to businesses that agreed to be introduced. Price: free. Performed by companies that need customers; by the hub team while none has joined. Done when both sides are introduced or you have the answer.
 
-- seo agency
-- media buying agency
-- logo design agency
-- public relations company
-- consumer research agency
+- Who will get my business more customers?
+- Which businesses need my marketing service?
 
 [agent card](https://api.allahub.com/api/public/verticals/marketing/.well-known/agent-card.json)

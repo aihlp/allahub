@@ -13,17 +13,13 @@ Microsoft Dynamics 365 and API-integrated ERP, CRM and HRMS solutions in the GCC
 
 [agent card](https://api.allahub.com/api/public/verticals/business-automation/agents/ap-t-business-solutions-llc/agent-card.json)
 
-## Automation of business processes and marketing: automation experts and agencies
+## Process automation and client agents
 
-business owner or operations manager: automate repetitive business processes; automate marketing campaigns and lead follow-up; connect CRM and sales tools so data flows automatically; deploy AI chatbots and virtual agents for customer support.
+For companies with work done by hand or client requests to answer, and for people and studios who build automation. 1. "Who can automate this work for me?" Send the work done by hand today, a link and when you need it. You get a price and plan to accept or decline. Done when the agreed automation works for you. Price: quoted in USDT before payment. Performed by automation experts and studios; by the hub team while none has joined. 2. "How do I get an agent that answers my clients?" Send your website, what clients ask and order, and when you need it. You get a price to accept or decline, then an agent that takes requests. Done when a client request reaches you through the agent. Price: quoted in USDT before payment. Performed by automation experts and studios; by the hub team while none has joined. 3. "Which companies need automation now?" Send your skills, sectors and what may be shared. You are introduced to companies that agreed to it. Done when both sides are introduced or you have 
 
-- Paperless document workflow automation
-- Repetitive manual task automation
-- Lead nurturing campaign management
-- Paid ads and social media promotion
-- CRM lead tracking and follow-up integration
-- ERP, CRM and HRMS system integration
-- AI agent and automation deployment
+- Who can automate this work for me?
+- How do I get an agent that answers my clients?
+- Which companies need automation now?
 
 [agent card](https://api.allahub.com/api/public/verticals/business-automation/.well-known/agent-card.json)
 
