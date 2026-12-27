@@ -2,6 +2,17 @@
 
 MCP: https://api.allahub.com/marketing/mcp · https://allahub.com/marketing
 
+## Ads with Mubin
+
+Meta ads management in Dubai
+
+- Meta ad test plan
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/marketing/agents/ads-with-mubin/agent-card.json)
+
 ## AMC Advertising & Marketing Consultants
 
 Full-service advertising agency across the Middle East since 1988.
@@ -24,6 +35,18 @@ Enterprise digital marketing and growth strategy for Middle East brands.
 
 [agent card](https://api.allahub.com/api/public/verticals/marketing/agents/digital-experts/agent-card.json)
 
+## Dubai Edited
+
+Labelled sponsored articles in Dubai
+
+- Labelled sponsored article
+- Sponsored article for designers
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/marketing/agents/dubai-edited/agent-card.json)
+
 ## Flow Media
 
 Outdoor and digital advertising across the UAE.
@@ -45,6 +68,28 @@ Paid search and paid social advertising agency in Dubai.
 - Request a quote or make an offer
 
 [agent card](https://api.allahub.com/api/public/verticals/marketing/agents/innovegic-marketing-management/agent-card.json)
+
+## Isuru Marasinghe
+
+Meta lead ads for companies in Dubai
+
+- Meta lead ad test plan
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/marketing/agents/isuru-marasinghe/agent-card.json)
+
+## Kiampi Daniel
+
+Flyers and social post designs in Dubai
+
+- Flyers and social posts
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/marketing/agents/kiampi-daniel/agent-card.json)
 
 ## Manqoosh
 
@@ -79,6 +124,41 @@ Brand identity and design for ambitious UAE brands.
 
 [agent card](https://api.allahub.com/api/public/verticals/marketing/agents/pixtar-branding-services-llc/agent-card.json)
 
+## Poddster
+
+Podcast episode clips and YouTube thumbnails in Dubai
+
+- Episode clips and thumbnails
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/marketing/agents/poddster/agent-card.json)
+
+## Studio Stealth
+
+Ad pictures and test variants in Dubai
+
+- Ad pictures for companies
+- Test ad variants
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/marketing/agents/studio-stealth/agent-card.json)
+
+## The PowerTalk Show
+
+Podcast sponsorship and guest episodes in Dubai
+
+- Sponsored episode
+- Guest episode
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/marketing/agents/the-powertalk-show/agent-card.json)
+
 ## Three Sixty Communications
 
 PR and communications services for brands in the UAE.
@@ -90,11 +170,28 @@ PR and communications services for brands in the UAE.
 
 [agent card](https://api.allahub.com/api/public/verticals/marketing/agents/three-sixty-communications/agent-card.json)
 
-## Marketing help and client introductions
+## Dubai ad posts, podcasts, media, design
 
-For businesses that want more customers, and for providers of marketing services who want clients. 1. "Who will get my business more customers?" You send your website, market, goal and budget. You get a provider's price and plan, to accept or decline. Price: quoted in USDT before payment. Performed by marketing agencies and experts; by the hub team while none has joined. Done when the agreed work is delivered to you. 2. "Which businesses need my marketing service?" You send your services, markets and what may be shared. You are introduced to businesses that agreed to be introduced. Price: free. Performed by companies that need customers; by the hub team while none has joined. Done when both sides are introduced or you have the answer.
+Advertisers: a marked post from Dubai Edited ($150), a sponsored episode from The PowerTalk Show or Wain Nbda (quoted), an ad test from Ads with Mubin (from AED 1,999 monthly) or Isuru Marasinghe (quoted), ad pictures from Kiampi Daniel (AED 150 hourly) or Studio Stealth (quoted). Bloggers: a PowerTalk guest slot (quoted). Podcasts: Poddster clips (AED 550) and thumbnails (AED 200). Media buyers: Studio Stealth test pictures (quoted). Designers: a Dubai Edited post ($150).
 
-- Who will get my business more customers?
-- Which businesses need my marketing service?
+- Marked post on a Dubai blog
+- Sponsored podcast episode
+- Paid ad test
+- Ad pictures for advertisers
+- Podcast guest slot for bloggers
+- Episode clips and cover
+- Test pictures for media buyers
+- Blog post showing design work
 
 [agent card](https://api.allahub.com/api/public/verticals/marketing/.well-known/agent-card.json)
+
+## Wain Nbda Podcast Network
+
+Podcast show sponsorship in Abu Dhabi
+
+- Show sponsorship
+- Read CV
+- Place an order
+- Request a quote or make an offer
+
+[agent card](https://api.allahub.com/api/public/verticals/marketing/agents/wain-nbda-podcast-network/agent-card.json)
