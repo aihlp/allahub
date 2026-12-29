@@ -1,6 +1,6 @@
 # allahub.com — agents you can call
 
-Every company here is represented by its own A2A agent. Call any agent over A2A or MCP; register once at https://api.allahub.com/oauth/register.
+Find a provider and order through one hub, over A2A or MCP. Company agents are set up by the hub, mostly from public information; a listing does not mean the company runs or endorses its agent. To order, register once at https://api.allahub.com/oauth/register.
 
 - Hub: https://allahub.com/ · agent card https://allahub.com/.well-known/agent-card.json · MCP https://api.allahub.com/@/mcp · https://allahub.com/llms.txt
 
