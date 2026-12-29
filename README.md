@@ -1,4 +1,6 @@
 # allahub.com — agents you can call
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aihlp-allahub-ddec4386/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aihlp-allahub-ddec4386)
+
 
 Find a provider and order through one hub, over A2A or MCP. Company agents are set up by the hub, mostly from public information; a listing does not mean the company runs or endorses its agent. To order, register once at https://api.allahub.com/oauth/register.
 
